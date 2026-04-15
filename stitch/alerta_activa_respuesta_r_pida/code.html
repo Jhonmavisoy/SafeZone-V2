@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#1a1a1a",
+                    "on-secondary-container": "#1a1a1a",
+                    "on-tertiary-fixed-variant": "#1a1a1a",
+                    "on-secondary-fixed-variant": "#1a1a1a",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed-variant": "#1a1a1a",
+                    "surface-bright": "#faf7f2",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#d6e3ff",
+                    "inverse-surface": "#1a1a1a",
+                    "surface-tint": "#1a1a1a",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f2ede5",
+                    "primary-fixed-dim": "#e6b800",
+                    "on-secondary": "#1a1a1a",
+                    "error": "#cc0000",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#0055ff",
+                    "secondary-container": "#ffdad6",
+                    "on-tertiary-container": "#1a1a1a",
+                    "surface-container": "#eee9e0",
+                    "secondary-fixed": "#ffdad6",
+                    "primary-container": "#ffcc00",
+                    "on-surface-variant": "#4a4a4a",
+                    "tertiary-container": "#d6e3ff",
+                    "surface-container-high": "#e8e3da",
+                    "on-surface": "#1a1a1a",
+                    "surface-variant": "#e8e3da",
+                    "surface": "#f5f0e8",
+                    "outline-variant": "#d0cbc3",
+                    "primary": "#1a1a1a",
+                    "surface-container-highest": "#e2ddd4",
+                    "tertiary-fixed-dim": "#a8c6ff",
+                    "on-primary-fixed": "#1a1a1a",
+                    "inverse-on-surface": "#f5f0e8",
+                    "background": "#f5f0e8",
+                    "primary-fixed": "#ffcc00",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#1a1a1a",
+                    "inverse-primary": "#f5f0e8",
+                    "on-tertiary-fixed": "#1a1a1a",
+                    "outline": "#1a1a1a",
+                    "secondary-fixed-dim": "#ffb3ab",
+                    "surface-dim": "#d6d1c9",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#e63b2e",
+                    "on-background": "#1a1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .neo-brutal-shadow {
+            box-shadow: 4px 4px 0px 0px rgba(26,26,26,1);
+        }
+        .active-alert-pulse {
+            animation: pulse-border 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-border {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 flex items-center justify-between px-6 h-20 bg-[#f5f0e8] border-b-4 border-[#1a1a1a] shadow-[4px_4px_0px_0px_rgba(26,26,26,1)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-3xl">security</span>
+<span class="font-headline font-black text-2xl tracking-tighter uppercase text-[#1a1a1a]">SMART COMMUNITY</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-secondary text-white p-2 border-2 border-primary">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+</div>
+</nav>
+<!-- Emergency Banner -->
+<div class="fixed top-20 left-0 w-full z-40 bg-secondary border-b-4 border-primary py-4 overflow-hidden">
+<div class="flex items-center justify-center gap-4 whitespace-nowrap active-alert-pulse">
+<span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">warning</span>
+<h1 class="font-headline font-black text-white text-2xl tracking-widest uppercase">¡ALERTA DE SEGURIDAD!</h1>
+<span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+</div>
+<!-- Main Content Canvas -->
+<main class="pt-44 pb-24 px-4 max-w-4xl mx-auto space-y-6">
+<!-- Neighbor Info & Sound Wave Representation -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+<div class="md:col-span-5 relative flex justify-center">
+<!-- Visual Sound Waves -->
+<div class="absolute inset-0 flex items-center justify-center -z-10">
+<div class="w-64 h-64 border-2 border-secondary rounded-full opacity-20 scale-150"></div>
+<div class="w-48 h-48 border-4 border-secondary rounded-full opacity-40 scale-125"></div>
+<div class="w-32 h-32 border-8 border-secondary rounded-full opacity-60 scale-110"></div>
+</div>
+<div class="border-4 border-primary bg-white p-2 neo-brutal-shadow w-48 h-48 overflow-hidden">
+<img alt="Neighbor in distress" class="w-full h-full object-cover" data-alt="middle-aged woman with worried expression, close-up portrait, high contrast lighting, neutral background, realistic photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWZtKKaTTVpFGLMMHuu9TgFdhhCuEg2zCfC6QmVCj_qgX6YKKxDobxfDh4TYjCI7fWrd15twsHIhZTRgaPInbOnUxk9GenZfzeTj7yShIqrh1h6qqEY4Msg03zTxcHvAypg3eXc5mcCrP8FFoIv0LVsIJgdm9pCxIHhciF-W5e4DO5p4CEAw5qQd75a397niQStmdTMEsLeSTe5FAwqikUCAFJGkaRtihmF-qpvHj-yCVQhz7ssWlE-AkzeMw_2sZ-q4i5QkQUWJc"/>
+</div>
+</div>
+<div class="md:col-span-7 bg-white border-4 border-primary p-6 neo-brutal-shadow">
+<p class="font-headline font-black text-secondary text-lg uppercase tracking-wider mb-2">VECINO EN PELIGRO</p>
+<h2 class="font-headline font-black text-4xl text-primary uppercase leading-none mb-4">MARÍA GARCÍA</h2>
+<div class="space-y-2 border-t-2 border-primary pt-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined font-bold">home</span>
+<span class="font-bold">Calle Principal #124, Dpto 4B</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined font-bold">distance</span>
+<span class="font-bold">A 450 metros de tu ubicación</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Grid Map Section -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2 border-4 border-primary bg-surface h-80 relative neo-brutal-shadow">
+<img alt="Street Map" class="w-full h-full object-cover grayscale opacity-80" data-alt="Modern street map showing a red navigation route line between two points in an urban environment, minimalist Bauhaus style" data-location="Madrid City Center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnhdTrDgb3_jMaskSxEeJCNO0574K4H1O0im-u53Kk2A8F3bGRN8eySnhGy5s5vepr8nWHftFlo5X6Q_kbF2-zxNRbkPjixHqYGm47nXH7PV9k_O5wnuP-lodIhQe1NNZDK9qGWwoMAsIhjQnx-E7czzbtnwXEcZWpq0PojetxVw4D4dhFkjQuLKlIHbo_ayJMQbM0iK_IOHQNhYXh9uyKYt8zBFei5emekno-DZWwr11IBMQoO544_WOi5xF6oloGJexDSMFt_sQ"/>
+<div class="absolute inset-0 bg-secondary/10 pointer-events-none"></div>
+<!-- Map UI Elements -->
+<div class="absolute top-4 left-4 bg-primary text-white font-headline px-3 py-1 text-sm font-bold uppercase">RUTA MÁS RÁPIDA</div>
+<div class="absolute bottom-4 right-4 bg-white border-2 border-primary px-3 py-1 font-black text-xl">4 MIN</div>
+</div>
+<div class="bg-primary-container border-4 border-primary p-6 neo-brutal-shadow flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<h3 class="font-headline font-black text-2xl uppercase leading-tight mb-2">TIPO DE EMERGENCIA</h3>
+<p class="font-bold text-lg uppercase">MÉDICA / SOS</p>
+</div>
+<div class="mt-4 pt-4 border-t-2 border-primary/20">
+<p class="text-sm font-bold opacity-70 italic">"He sufrido una caída y no puedo levantarme. Por favor ayuda."</p>
+</div>
+</div>
+</div>
+<!-- Action Buttons Section -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
+<button class="bg-[#ffcc00] border-4 border-[#1a1a1a] p-6 flex items-center justify-center gap-4 group hover:bg-[#1a1a1a] hover:text-white transition-colors neo-brutal-shadow active:translate-x-1 active:translate-y-1 active:shadow-none">
+<span class="material-symbols-outlined text-4xl group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">directions_run</span>
+<span class="font-headline font-black text-2xl uppercase">VOY EN CAMINO</span>
+</button>
+<button class="bg-secondary border-4 border-primary p-6 flex items-center justify-center gap-4 text-white group hover:bg-white hover:text-secondary transition-colors neo-brutal-shadow active:translate-x-1 active:translate-y-1 active:shadow-none">
+<span class="material-symbols-outlined text-4xl group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">local_police</span>
+<span class="font-headline font-black text-2xl uppercase">LLAMAR A POLICÍA</span>
+</button>
+</div>
+<!-- Status Tracker (Bento Small) -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="border-2 border-primary bg-white p-3 flex items-center gap-2">
+<span class="w-3 h-3 bg-green-500 rounded-full"></span>
+<span class="font-bold text-xs uppercase">3 Vecinos avisados</span>
+</div>
+<div class="border-2 border-primary bg-[#ffcc00] p-3 flex items-center gap-2">
+<span class="w-3 h-3 bg-primary rounded-full"></span>
+<span class="font-bold text-xs uppercase">1 En camino</span>
+</div>
+<div class="border-2 border-primary bg-white p-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="font-bold text-xs uppercase">Hace 2 minutos</span>
+</div>
+<div class="border-2 border-primary bg-white p-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+<span class="font-bold text-xs uppercase">ID Verificado</span>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Hidden on this focused screen based on "Task-Focused" suppression rule, but included for structure reference as per Shared Components instructions, we will hide it to prioritize the emergency context) -->
+<!-- Applying Suppression Logic: Hide shell to prioritize the emergency canvas -->
+<div class="hidden sm:block fixed bottom-0 left-0 right-0 bg-primary text-white py-2 text-center text-[10px] font-black uppercase tracking-widest">
+        MODO DE EMERGENCIA ACTIVO — PRIORIDAD ALTA
+    </div>
+</body></html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#1a1a1a",
+                    "on-secondary-container": "#1a1a1a",
+                    "on-tertiary-fixed-variant": "#1a1a1a",
+                    "on-secondary-fixed-variant": "#1a1a1a",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed-variant": "#1a1a1a",
+                    "surface-bright": "#faf7f2",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#d6e3ff",
+                    "inverse-surface": "#1a1a1a",
+                    "surface-tint": "#1a1a1a",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f2ede5",
+                    "primary-fixed-dim": "#e6b800",
+                    "on-secondary": "#1a1a1a",
+                    "error": "#cc0000",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#0055ff",
+                    "secondary-container": "#ffdad6",
+                    "on-tertiary-container": "#1a1a1a",
+                    "surface-container": "#eee9e0",
+                    "secondary-fixed": "#ffdad6",
+                    "primary-container": "#ffcc00",
+                    "on-surface-variant": "#4a4a4a",
+                    "tertiary-container": "#d6e3ff",
+                    "surface-container-high": "#e8e3da",
+                    "on-surface": "#1a1a1a",
+                    "surface-variant": "#e8e3da",
+                    "surface": "#f5f0e8",
+                    "outline-variant": "#d0cbc3",
+                    "primary": "#1a1a1a",
+                    "surface-container-highest": "#e2ddd4",
+                    "tertiary-fixed-dim": "#a8c6ff",
+                    "on-primary-fixed": "#1a1a1a",
+                    "inverse-on-surface": "#f5f0e8",
+                    "background": "#f5f0e8",
+                    "primary-fixed": "#ffcc00",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#1a1a1a",
+                    "inverse-primary": "#f5f0e8",
+                    "on-tertiary-fixed": "#1a1a1a",
+                    "outline": "#1a1a1a",
+                    "secondary-fixed-dim": "#ffb3ab",
+                    "surface-dim": "#d6d1c9",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#e63b2e",
+                    "on-background": "#1a1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f0e8;
+        }
+        .headline-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .brutalist-shadow {
+            box-shadow: 4px 4px 0px 0px rgba(26, 26, 26, 1);
+        }
+        .brutalist-shadow-active {
+            box-shadow: 0px 0px 0px 0px rgba(26, 26, 26, 1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 h-20 bg-[#f5f0e8] dark:bg-stone-900 border-b-4 border-[#1a1a1a] shadow-[4px_4px_0px_0px_rgba(26,26,26,1)]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#1a1a1a] dark:text-stone-100" data-icon="security">security</span>
+<h1 class="text-2xl font-black text-[#1a1a1a] dark:text-stone-50 font-['Space_Grotesk'] uppercase tracking-tighter">SMART COMMUNITY</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center border-2 border-[#1a1a1a] hover:bg-[#ffcc00] transition-colors active:translate-x-1 active:translate-y-1 active:shadow-none">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-28 pb-32 px-6 max-w-4xl mx-auto">
+<!-- Page Title -->
+<div class="mb-10">
+<h2 class="headline-font text-5xl font-black uppercase leading-none tracking-tighter mb-2 border-l-8 border-[#e63b2e] pl-4">REPORTE COMUNITARIO</h2>
+<p class="font-body text-lg font-medium opacity-80">Selecciona el tipo de incidente y bríndanos detalles.</p>
+</div>
+<!-- Report Form -->
+<section class="space-y-8">
+<!-- Incident Type Grid -->
+<div>
+<label class="headline-font font-bold uppercase tracking-widest text-sm mb-4 block">1. TIPO DE INCIDENTE</label>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Robo -->
+<button class="flex flex-col items-center justify-center p-6 border-4 border-[#1a1a1a] bg-white hover:bg-[#ffcc00] transition-colors group brutalist-shadow active:translate-x-1 active:translate-y-1 active:shadow-none">
+<span class="material-symbols-outlined text-5xl mb-4" data-icon="theater_comedy">theater_comedy</span>
+<span class="headline-font font-bold text-xs uppercase">Robo</span>
+</button>
+<!-- Persona Sospechosa -->
+<button class="flex flex-col items-center justify-center p-6 border-4 border-[#1a1a1a] bg-[#ffcc00] transition-colors group brutalist-shadow active:translate-x-1 active:translate-y-1 active:shadow-none">
+<span class="material-symbols-outlined text-5xl mb-4" data-icon="person_search">person_search</span>
+<span class="headline-font font-bold text-xs uppercase">Persona Sospechosa</span>
+</button>
+<!-- Falla de Luz -->
+<button class="flex flex-col items-center justify-center p-6 border-4 border-[#1a1a1a] bg-white hover:bg-[#ffcc00] transition-colors group brutalist-shadow active:translate-x-1 active:translate-y-1 active:shadow-none">
+<span class="material-symbols-outlined text-5xl mb-4" data-icon="light_off">light_off</span>
+<span class="headline-font font-bold text-xs uppercase">Falla de Luz</span>
+</button>
+<!-- Emergencia Médica -->
+<button class="flex flex-col items-center justify-center p-6 border-4 border-[#1a1a1a] bg-white hover:bg-[#e63b2e] hover:text-white transition-colors group brutalist-shadow active:translate-x-1 active:translate-y-1 active:shadow-none">
+<span class="material-symbols-outlined text-5xl mb-4" data-icon="medical_services">medical_services</span>
+<span class="headline-font font-bold text-xs uppercase text-center leading-tight">Emergencia Médica</span>
+</button>
+</div>
+</div>
+<!-- Description & Media Section -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Text Area -->
+<div class="flex flex-col">
+<label class="headline-font font-bold uppercase tracking-widest text-sm mb-4 block">2. DESCRIPCIÓN BREVE</label>
+<textarea class="flex-grow p-4 border-4 border-[#1a1a1a] bg-white focus:outline-none focus:ring-0 focus:bg-[#f5f0e8] font-body text-base brutalist-shadow" placeholder="Escribe aquí los detalles de lo ocurrido..." rows="6"></textarea>
+</div>
+<!-- Media Attach & Location -->
+<div class="space-y-6">
+<div>
+<label class="headline-font font-bold uppercase tracking-widest text-sm mb-4 block">3. ADJUNTAR EVIDENCIA</label>
+<button class="w-full flex items-center justify-center gap-4 py-8 border-4 border-dashed border-[#1a1a1a] bg-white hover:bg-stone-100 transition-colors">
+<span class="material-symbols-outlined text-4xl" data-icon="add_a_photo">add_a_photo</span>
+<span class="headline-font font-bold uppercase">Añadir Foto/Video</span>
+</button>
+</div>
+<div>
+<label class="headline-font font-bold uppercase tracking-widest text-sm mb-4 block">4. UBICACIÓN PRECISA</label>
+<div class="relative w-full h-40 border-4 border-[#1a1a1a] bg-stone-200 overflow-hidden brutalist-shadow">
+<img class="w-full h-full object-cover grayscale contrast-125" data-alt="Abstract minimalist map graphic with high contrast streets and a central red marker in Bauhaus style" data-location="Barcelona" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_Yl2nQTQ9NPMVeaXX-n0Tq9HZmHUl1W6NXqfwqquMTWl0cxlc4bX3vGBv6Dy5QITZXBrFKBQkNFgHf0q1oTcEZEK-rNtxgsrTZEsGA_LyeksVIkpZV3E4YmLqLFnIq8KVTVpQy3FkdYGQ6qa5okg-fcC-E6hNIMt8ayl8EJi8X5DaO7NDNgrJtdbmbgfDJD9h83bRZmDXUMhTo9Vp8YrJ_J_Ztc2w2HtGq_GIMzgxm3GQRfwxjeU7W-X7Xc1hIPGGn_U9ZaXMoLM"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-[#e63b2e] text-5xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="absolute bottom-2 left-2 bg-white border-2 border-[#1a1a1a] px-2 py-1 flex items-center gap-2">
+<span class="material-symbols-outlined text-xs" data-icon="my_location">my_location</span>
+<span class="font-body text-[10px] font-bold uppercase">Confirmar ubicación</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="pt-6">
+<button class="w-full py-6 bg-[#e63b2e] text-white border-4 border-[#1a1a1a] headline-font font-black text-2xl uppercase tracking-tighter brutalist-shadow hover:bg-[#1a1a1a] hover:text-[#ffcc00] transition-all active:translate-x-1 active:translate-y-1 active:shadow-none">
+                    PUBLICAR REPORTE
+                </button>
+<p class="mt-4 text-center font-body text-xs font-bold uppercase opacity-60">Tu reporte será compartido con la central de seguridad y vecinos cercanos.</p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 grid grid-cols-5 h-20 items-stretch bg-[#f5f0e8] dark:bg-stone-900 border-t-4 border-[#1a1a1a] dark:border-white">
+<!-- MAP -->
+<a class="flex flex-col items-center justify-center text-[#1a1a1a] dark:text-stone-400 h-full w-full hover:bg-[#0055ff] hover:text-white transition-colors active:bg-[#e63b2e] active:text-white" href="#">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] uppercase">MAP</span>
+</a>
+<!-- REPORTS (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-[#ffcc00] dark:bg-[#ffcc00] text-[#1a1a1a] border-2 border-[#1a1a1a] h-full w-full" href="#">
+<span class="material-symbols-outlined" data-icon="edit_document" style="font-variation-settings: 'FILL' 1;">edit_document</span>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] uppercase">REPORTS</span>
+</a>
+<!-- SOS -->
+<a class="flex flex-col items-center justify-center text-[#1a1a1a] dark:text-stone-400 h-full w-full hover:bg-[#0055ff] hover:text-white transition-colors active:bg-[#e63b2e] active:text-white" href="#">
+<span class="material-symbols-outlined" data-icon="emergency">emergency</span>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] uppercase">SOS</span>
+</a>
+<!-- ALERTS -->
+<a class="flex flex-col items-center justify-center text-[#1a1a1a] dark:text-stone-400 h-full w-full hover:bg-[#0055ff] hover:text-white transition-colors active:bg-[#e63b2e] active:text-white" href="#">
+<span class="material-symbols-outlined" data-icon="notifications_active">notifications_active</span>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] uppercase">ALERTS</span>
+</a>
+<!-- PROFILE -->
+<a class="flex flex-col items-center justify-center text-[#1a1a1a] dark:text-stone-400 h-full w-full hover:bg-[#0055ff] hover:text-white transition-colors active:bg-[#e63b2e] active:text-white" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] uppercase">PROFILE</span>
+</a>
+</nav>
+</body></html>

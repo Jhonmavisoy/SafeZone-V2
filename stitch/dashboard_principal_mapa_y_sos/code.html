@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-secondary-fixed": "#1a1a1a",
+                "on-secondary-container": "#1a1a1a",
+                "on-tertiary-fixed-variant": "#1a1a1a",
+                "on-secondary-fixed-variant": "#1a1a1a",
+                "on-primary": "#ffffff",
+                "on-primary-fixed-variant": "#1a1a1a",
+                "surface-bright": "#faf7f2",
+                "surface-container-lowest": "#ffffff",
+                "tertiary-fixed": "#d6e3ff",
+                "inverse-surface": "#1a1a1a",
+                "surface-tint": "#1a1a1a",
+                "error-container": "#ffdad6",
+                "surface-container-low": "#f2ede5",
+                "primary-fixed-dim": "#e6b800",
+                "on-secondary": "#1a1a1a",
+                "error": "#cc0000",
+                "on-error-container": "#93000a",
+                "tertiary": "#0055ff",
+                "secondary-container": "#ffdad6",
+                "on-tertiary-container": "#1a1a1a",
+                "surface-container": "#eee9e0",
+                "secondary-fixed": "#ffdad6",
+                "primary-container": "#ffcc00",
+                "on-surface-variant": "#4a4a4a",
+                "tertiary-container": "#d6e3ff",
+                "surface-container-high": "#e8e3da",
+                "on-surface": "#1a1a1a",
+                "surface-variant": "#e8e3da",
+                "surface": "#f5f0e8",
+                "outline-variant": "#d0cbc3",
+                "primary": "#1a1a1a",
+                "surface-container-highest": "#e2ddd4",
+                "tertiary-fixed-dim": "#a8c6ff",
+                "on-primary-fixed": "#1a1a1a",
+                "inverse-on-surface": "#f5f0e8",
+                "background": "#f5f0e8",
+                "primary-fixed": "#ffcc00",
+                "on-error": "#ffffff",
+                "on-primary-container": "#1a1a1a",
+                "inverse-primary": "#f5f0e8",
+                "on-tertiary-fixed": "#1a1a1a",
+                "outline": "#1a1a1a",
+                "secondary-fixed-dim": "#ffb3ab",
+                "surface-dim": "#d6d1c9",
+                "on-tertiary": "#ffffff",
+                "secondary": "#e63b2e",
+                "on-background": "#1a1a1a"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "fontFamily": {
+                "headline": ["Space Grotesk"],
+                "body": ["Inter"],
+                "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Space Grotesk', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 h-20 bg-[#f5f0e8] dark:bg-stone-900 border-b-4 border-[#1a1a1a] shadow-[4px_4px_0px_0px_rgba(26,26,26,1)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-[#1a1a1a] dark:text-stone-100" data-icon="security">security</span>
+<h1 class="text-2xl font-black text-[#1a1a1a] dark:text-stone-50 font-['Space_Grotesk'] uppercase tracking-tighter">SMART COMMUNITY</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 border-2 border-[#1a1a1a] bg-white hover:bg-[#ffcc00] transition-colors active:translate-x-1 active:translate-y-1 active:shadow-none shadow-[2px_2px_0px_0px_rgba(26,26,26,1)]">
+<span class="material-symbols-outlined block" data-icon="notifications">notifications</span>
+</button>
+<div class="w-10 h-10 border-2 border-[#1a1a1a] overflow-hidden">
+<img alt="Profile" data-alt="Close up portrait of a man with a confident expression in an urban setting with high contrast lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSydqIbaM0y3FWxrp9QWWVhEjBLyMpzxSZP4TvjCGSD4HgCXHfAFsMqnPW2k3Rgy9R86ae0I9giDDCMbEHmbF_ScNRzXv-SE8DipULwiCEj2F-Lj1xdCwl8Yb-tfrc_LSrABxdGtDPC7hRXvzb6_B-2Ek01csiLRKlSiqJcDH8GBjSisbJw6Ljb7hdUmWtWp22hqtjFObQHdBHNO5qq4vMBTR6CJoc1n6Uk17cMA8xnD442wa5xvtGXRN035dlG8rWzbOBxggm7DM"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-20 pb-20 flex flex-col md:flex-row">
+<!-- Interactive Map Section (70% height on mobile, 70% width on desktop) -->
+<section class="relative w-full h-[574px] md:h-auto md:w-3/4 border-b-4 md:border-b-0 md:border-r-4 border-[#1a1a1a] overflow-hidden">
+<!-- Map Simulation -->
+<div class="absolute inset-0 bg-stone-200">
+<img class="w-full h-full object-cover grayscale opacity-80" data-alt="Clean minimalist city map with geometric street patterns and high contrast architectural shapes" data-location="Barcelona" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxD6bk_d3oqyk0nLtZIbk060vthadryiNavbGbRfNODO7Hbn89UvDzkOacByEinocWx7rTzB3HENeuDtW4b_XPDyObsjx_BNX29TuplD93IBZXdMXN9FyLl6IQSiTD8q8xOF8o-244L25_TwEyeQir3FDm26xHlY-lysNdLju0F_wHxeYLsM6cFhWzj1Rgl6pp7C8TITvw7E-GKgPubmrA0tJIJ9xBbXr4Nf91nD_y9__bbQ320LA6G0g_nXRHLX5XsFyyuDuCyek"/>
+</div>
+<!-- Neighborhood Indicators (Pins) -->
+<div class="absolute top-1/4 left-1/3 group cursor-pointer">
+<div class="bg-[#ffcc00] border-2 border-[#1a1a1a] px-2 py-1 flex items-center gap-1 shadow-[2px_2px_0px_0px_rgba(26,26,26,1)] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none">
+<span class="material-symbols-outlined text-sm" data-icon="person">person</span>
+<span class="text-[10px] font-bold font-headline">CARLOS M.</span>
+</div>
+<div class="w-0.5 h-4 bg-[#1a1a1a] mx-auto"></div>
+</div>
+<div class="absolute top-1/2 right-1/4 group cursor-pointer">
+<div class="bg-[#0055ff] text-white border-2 border-[#1a1a1a] px-2 py-1 flex items-center gap-1 shadow-[2px_2px_0px_0px_rgba(26,26,26,1)]">
+<span class="material-symbols-outlined text-sm" data-icon="person">person</span>
+<span class="text-[10px] font-bold font-headline">ELENA R.</span>
+</div>
+<div class="w-0.5 h-4 bg-[#1a1a1a] mx-auto"></div>
+</div>
+<!-- Map Controls Overlay -->
+<div class="absolute right-4 top-4 flex flex-col gap-2">
+<button class="bg-white border-2 border-[#1a1a1a] p-2 shadow-[2px_2px_0px_0px_rgba(26,26,26,1)] hover:bg-[#ffcc00]">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+<button class="bg-white border-2 border-[#1a1a1a] p-2 shadow-[2px_2px_0px_0px_rgba(26,26,26,1)] hover:bg-[#ffcc00]">
+<span class="material-symbols-outlined" data-icon="remove">remove</span>
+</button>
+<button class="bg-white border-2 border-[#1a1a1a] p-2 shadow-[2px_2px_0px_0px_rgba(26,26,26,1)] hover:bg-[#ffcc00]">
+<span class="material-symbols-outlined" data-icon="my_location">my_location</span>
+</button>
+</div>
+<!-- SOS Floating Button (Centered bottom of map) -->
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10">
+<button class="w-24 h-24 rounded-full bg-[#e63b2e] border-4 border-[#1a1a1a] flex flex-col items-center justify-center text-white shadow-[6px_6px_0px_0px_rgba(26,26,26,1)] active:shadow-none active:translate-x-1 active:translate-y-1 transition-all group">
+<span class="material-symbols-outlined text-4xl" data-icon="bolt" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-headline font-bold text-sm tracking-widest mt-1">SOS</span>
+</button>
+</div>
+</section>
+<!-- Side Panel / Community Status -->
+<aside class="flex-grow bg-[#f5f0e8] p-6 space-y-6">
+<div class="border-4 border-[#1a1a1a] bg-white p-4 shadow-[4px_4px_0px_0px_rgba(26,26,26,1)]">
+<h3 class="font-headline font-black text-xl mb-4 border-b-2 border-[#1a1a1a] pb-2 uppercase italic">VECINOS ACTIVOS</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 border-2 border-[#1a1a1a] bg-[#ffcc00]">
+<img class="w-full h-full object-cover" data-alt="Portrait of a friendly smiling man with glasses and casual wear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAduHpXCh8ayUPut9yPi26uYwfN0WBugg__DwAE7hg2Udplo7pNN0486-Bh7ierd6MKy1Cx44FPMu1kPMTyIZKZC0hcaQxzDNjV5XXDc2Ihm4uUHCmWjD-XqJtHn_zsXpU4Qjq95xMmTVmkmh5HIETXlzKpbaRVv0VdoPH9pBXIebtRnY48O4hqM_5znrVTDvBGmiHHlIYo886oEZjpCX7AV_yEevowLfqSNYRhEtBESvGGo5Uqr2zoBLpKXPyzQgFUxi8PIwV15AE"/>
+</div>
+<div class="flex-grow">
+<p class="font-headline font-bold text-sm">JUAN PEREZ</p>
+<p class="text-[10px] text-gray-600">A 200m de tu ubicación</p>
+</div>
+<span class="w-3 h-3 bg-green-500 border border-[#1a1a1a]"></span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 border-2 border-[#1a1a1a] bg-[#0055ff]">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young woman with a warm expression and bright lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAl02s6aIe909Em4agdYMOV4f7IoR-hkwfvZm2cY13cKG6lQl6XS_pYZxPMikBHtyphAixPB4DncctejJsgJKRNGpb1qUC4ICO8l0Rk-_1vNVDXvHVo5I9_ey-is2FA7_TIdK8FYngaAL70qT2FA3SIIkqo5jz32bKyX_sbNKgBgFlWSCaNISOtJClMR10us38x9lMbaoZHyA8Z-FFzuNl5QkKMclHh25zltbelJtTzlWZngUOLNMKM15qcRzfHR57UhLxEgSvuVo"/>
+</div>
+<div class="flex-grow">
+<p class="font-headline font-bold text-sm">MARTA GÓMEZ</p>
+<p class="text-[10px] text-gray-600">A 450m de tu ubicación</p>
+</div>
+<span class="w-3 h-3 bg-green-500 border border-[#1a1a1a]"></span>
+</div>
+</div>
+</div>
+<div class="border-4 border-[#1a1a1a] bg-[#ffcc00] p-4 shadow-[4px_4px_0px_0px_rgba(26,26,26,1)]">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined" data-icon="campaign">campaign</span>
+<h3 class="font-headline font-black text-lg uppercase">ALERTA RECIENTE</h3>
+</div>
+<p class="text-xs font-medium font-body leading-tight">Actividad sospechosa reportada en Calle Mayor 45. Ver detalles ahora.</p>
+<button class="mt-4 w-full bg-[#1a1a1a] text-white py-2 font-headline font-bold uppercase text-xs hover:bg-[#0055ff] transition-colors">
+                    VER REPORTES
+                </button>
+</div>
+</aside>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 grid grid-cols-5 h-20 items-stretch bg-[#f5f0e8] dark:bg-stone-900 border-t-4 border-[#1a1a1a] dark:border-white">
+<!-- Active Tab: MAP -->
+<a class="flex flex-col items-center justify-center bg-[#ffcc00] dark:bg-[#ffcc00] text-[#1a1a1a] border-2 border-[#1a1a1a] h-full w-full group" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="map" style="font-variation-settings: 'FILL' 1;">map</span>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] uppercase mt-1">MAP</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1a1a1a] dark:text-stone-400 h-full w-full hover:bg-[#0055ff] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="edit_document">edit_document</span>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] uppercase mt-1">REPORTS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1a1a1a] dark:text-stone-400 h-full w-full hover:bg-[#0055ff] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl text-[#e63b2e]" data-icon="emergency">emergency</span>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] uppercase mt-1">SOS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1a1a1a] dark:text-stone-400 h-full w-full hover:bg-[#0055ff] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="notifications_active">notifications_active</span>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] uppercase mt-1">ALERTS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1a1a1a] dark:text-stone-400 h-full w-full hover:bg-[#0055ff] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="person">person</span>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] uppercase mt-1">PROFILE</span>
+</a>
+</nav>
+</body></html>
